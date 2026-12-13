@@ -53,13 +53,6 @@ Vietnamese interactive educational web application featuring exercises, audio fe
 
 [Live demo](https://hoc-tap-lop-2.pages.dev/)
 
-## Additional Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [CJade Room Rental](https://github.com/ntc244/phongtro-cjade) | Full-stack rental listing application | React, Node.js, Express, MySQL |
-| [Driving License Exam Practice](https://github.com/ntc244/btl-thibanglaixe) | Native Android theory practice and mock examination application | Java, Android SDK, SQLite |
-
 Source repositories may be private while documentation and security reviews are in progress. Access is required to view private source code.
 
 ## Education & Languages
