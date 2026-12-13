@@ -33,7 +33,7 @@ Retail point-of-sale and inventory management system, currently under developmen
 
 **Stack:** Angular 21, ASP.NET Core / .NET 10, EF Core, SQL Server.
 
-### [CJade Shop](https://github.com/ntc244/Cjade_shop)
+### [CJade Shop](https://github.com/ntc244/CJadeShop)
 
 Independently completed graduation project for fashion e-commerce and retail sales management. Includes online and in-store sales, product variants, order workflows, customer management and promotions.
 
